@@ -3,6 +3,7 @@
   programs.ssh = {
     enable = true;
     enableDefaultConfig = false; # defaults are spelled out in the "*" block below
+    includes = [ "~/.ssh/ssh_config.local" ];
 
     settings = {
       "*" = {
