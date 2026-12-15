@@ -39,4 +39,6 @@ in
 
   programs.git.enable = true;
   programs.home-manager.enable = true;
+
+  services.playerctld.enable = true;
 }
